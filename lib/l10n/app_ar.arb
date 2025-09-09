@@ -1,0 +1,26 @@
+{
+  "@@locale": "ar",
+  "appTitle": "فايود كار",
+  "selectCar": "اختر السيارة",
+  "settings": "الإعدادات",
+  "startGame": "ابدأ اللعبة",
+  "carGarage": "جراج السيارات",
+  "bmwM3": "بي إم دبليو إم 3",
+  "mercedesSClass": "مرسيدس إس كلاس",
+  "audiR8": "أودي آر 8",
+  "speed": "السرعة",
+  "acceleration": "التسارع",
+  "handling": "التحكم",
+  "braking": "الفرامل",
+  "loading": "جاري التحميل...",
+  "language": "اللغة",
+  "soundEffects": "المؤثرات الصوتية",
+  "music": "الموسيقى",
+  "graphics": "الرسومات",
+  "controls": "التحكم",
+  "about": "حول اللعبة",
+  "version": "الإصدار",
+  "developer": "المطور",
+  "fayoudTeam": "فريق فايود"
+}
+

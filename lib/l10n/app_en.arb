@@ -1,0 +1,26 @@
+{
+  "@@locale": "en",
+  "appTitle": "Fayoud Car",
+  "selectCar": "Select Car",
+  "settings": "Settings",
+  "startGame": "Start Game",
+  "carGarage": "Car Garage",
+  "bmwM3": "BMW M3",
+  "mercedesSClass": "Mercedes S-Class",
+  "audiR8": "Audi R8",
+  "speed": "Speed",
+  "acceleration": "Acceleration",
+  "handling": "Handling",
+  "braking": "Braking",
+  "loading": "Loading...",
+  "language": "Language",
+  "soundEffects": "Sound Effects",
+  "music": "Music",
+  "graphics": "Graphics",
+  "controls": "Controls",
+  "about": "About",
+  "version": "Version",
+  "developer": "Developer",
+  "fayoudTeam": "Fayoud Team"
+}
+

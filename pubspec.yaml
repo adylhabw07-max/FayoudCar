@@ -1,0 +1,54 @@
+name: fayoud_car
+description: لعبة سيارات واقعية - Fayoud Car
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+  flutter_unity_widget: ^2022.2.0
+  shared_preferences: ^2.2.2
+  lottie: ^2.7.0
+  google_fonts: ^6.1.0
+  flutter_staggered_animations: ^1.1.1
+  cached_network_image: ^3.3.0
+  flutter_svg: ^2.0.9
+  provider: ^6.1.1
+  flutter_launcher_icons: ^0.13.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/cars/
+    - assets/sounds/
+    - assets/maps/
+    - assets/images/
+    - assets/animations/
+    - assets/icons/
+  
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+

@@ -1,0 +1,98 @@
+import '../models/car.dart';
+
+class CarService {
+  final List<Car> _cars = [
+    Car(
+      id: "1",
+      name: "Maybach SL-Class",
+      brand: "Mercedes",
+      imagePath: "assets/cars/maybach_sl.png",
+      speed: 315,
+      acceleration: 3.6,
+      handling: 4.7,
+    ),
+    Car(
+      id: "2",
+      name: "Maybach S-Class",
+      brand: "Mercedes",
+      imagePath: "assets/cars/maybach_s.png",
+      speed: 320,
+      acceleration: 3.5,
+      handling: 4.8,
+    ),
+    Car(
+      id: "3",
+      name: "AMG S63",
+      brand: "Mercedes",
+      imagePath: "assets/cars/amg_s63.png",
+      speed: 330,
+      acceleration: 3.4,
+      handling: 4.9,
+    ),
+    Car(
+      id: "4",
+      name: "G-Class (G63 AMG)",
+      brand: "Mercedes",
+      imagePath: "assets/cars/g63_amg.png",
+      speed: 290,
+      acceleration: 4.5,
+      handling: 4.2,
+    ),
+    Car(
+      id: "5",
+      name: "AMG GLS63",
+      brand: "Mercedes",
+      imagePath: "assets/cars/amg_gls63.png",
+      speed: 300,
+      acceleration: 4.2,
+      handling: 4.5,
+    ),
+    Car(
+      id: "6",
+      name: "AMG GLE-Class",
+      brand: "Mercedes",
+      imagePath: "assets/cars/amg_gle.png",
+      speed: 310,
+      acceleration: 3.9,
+      handling: 4.6,
+    ),
+    Car(
+      id: "7",
+      name: "E-Class",
+      brand: "Mercedes",
+      imagePath: "assets/cars/e_class.png",
+      speed: 280,
+      acceleration: 5.0,
+      handling: 4.3,
+    ),
+    Car(
+      id: "8",
+      name: "CLA-Class",
+      brand: "Mercedes",
+      imagePath: "assets/cars/cla_class.png",
+      speed: 270,
+      acceleration: 5.2,
+      handling: 4.1,
+    ),
+    Car(
+      id: "9",
+      name: "GLE-Class",
+      brand: "Mercedes",
+      imagePath: "assets/cars/gle_class.png",
+      speed: 295,
+      acceleration: 4.7,
+      handling: 4.4,
+    ),
+    Car(
+      id: "10",
+      name: "E-Class Wagon",
+      brand: "Mercedes",
+      imagePath: "assets/cars/e_class_wagon.png",
+      speed: 285,
+      acceleration: 4.9,
+      handling: 4.2,
+    ),
+  ];
+
+  List<Car> getCars() => _cars;
+}
